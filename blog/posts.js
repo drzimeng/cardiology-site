@@ -2697,6 +2697,75 @@ CMD 不是一个病，而是一组机制，常混合存在：
   },
 
   {
+    slug: "attr-cardiac-amyloidosis-wall-hard-2026-12-08",
+    title: "心脏的\"墙\"也会变硬？——转甲状腺素蛋白心脏淀粉样变，一次讲清三个问题",
+    date: "2026-12-08",
+    tags: ["心脏淀粉样变", "ATTR-CM", "转甲状腺素蛋白", "左室肥厚", "腕管综合征", "心血管科普"],
+    author: "孟自力",
+    summary: "心肌增厚，除了高血压和肥厚型心肌病，还有第三种可能——异常蛋白一点点沉积到心肌里，把心脏\"墙\"灌得又厚又硬。这种病过去几乎没药可治，最近两三年却接连有了新药并进入医保。本文从心内科医生视角，用\"墙里渗进水泥\"的比喻，讲清它是什么、怎么发现、以及治疗的新进展与边界。科普参考，个体差异大，请遵医嘱就诊。",
+    body: `昨天我们聊了心肌这堵"墙"变厚的情形——肥厚型心肌病。今天顺着同一堵墙再往深处走一步：如果墙不只是变厚，而是被一种异常蛋白一点点"灌"得又厚又硬，会怎样？
+
+这就是<strong>转甲状腺素蛋白心脏淀粉样变（ATTR-CM）</strong>。它和肥厚型心肌病，是"心肌增厚"这同一个表现下的两条完全不同的路：一个是心肌细胞自己变大，一个是细胞之间被沉积物填满。门诊里它很容易被漏掉——不少患者一开始被当成"射血分数保留的心衰"或"高血压性心脏病"，真正的病因没查出来。
+
+## 一、心肌变厚，还可能是蛋白"堆"进去了
+
+昨天说心肌这堵墙会"变厚"，今天说另一种——它被一种东西"灌"得又厚又硬。这种东西叫<strong>转甲状腺素蛋白</strong>，本来是身体里正常的运输蛋白；一旦它"散架"、折叠出错，就会变成细小的淀粉样纤维，一点点沉积到心肌细胞之间。
+
+打个比方：墙不是砖块变多了，而是砖缝里渗进了水泥——又厚又硬，心脏舒张的时候反而充不进血。
+
+它分两型。一种跟年龄有关，六十岁以上、尤其男性更多见，不遗传；另一种跟基因有关，会传给子女。它还特别容易被漏掉，因为很多患者一开始被当成"射血分数保留的心衰"，查了半天没找到真正原因。
+
+所以体检查出"左室肥厚"，别只往高血压、肥厚型心肌病上想。<strong>"厚"要看原因——是砖多了，还是缝里灌了东西，处理完全不同。</strong>
+
+## 二、心脏之外的线索：手腕、腰腿、手脚麻
+
+真正难的不是知道这个病，而是"什么时候想到它"。
+
+有几组线索特别有价值：
+
+- <strong>双侧腕管综合征</strong>：两只手腕都做过手术，或经常手麻；
+- <strong>腰椎管狭窄</strong>：腰腿痛、走路受限；
+- <strong>心电图与超声"对不上"</strong>：超声明明看到心肌很厚，心电图却没有高电压——因为厚出来的很多不是会放电的心肌细胞，而是沉积进去的蛋白；
+- <strong>肌钙蛋白持续低水平升高</strong>；
+- <strong>站起来头晕</strong>（体位性低血压）、手脚发麻等神经方面的表现。
+
+这些信号<strong>单独拿出来都不算数</strong>，有其中一条也不等于得了这个病。但当它们和"原因不明的心肌增厚"凑在一起，怀疑程度就该明显提高。
+
+这里有一条重要的安全线：确诊之前，必须先抽血、验尿，<strong>排除另一种叫"轻链型"的淀粉样变</strong>——它的治疗方向完全不同，这一步绝不能跳过，由医生来安排。所以如果家人是"心肌增厚加上上面这些线索"，别自己上网对号入座，带上既往手术记录和检查报告，到有经验的心脏中心，让医生把心电图、超声、验血、必要时影像一起看。
+
+心脏的病，线索常常在心脏之外。多想一步，但别自己下结论。
+
+## 三、从"没药可治"到三年三类新药
+
+一听"心肌变硬、还会慢慢加重"，很多人觉得没办法。但这个病最近几年，真的不一样了。
+
+过去主要是对症处理。现在的办法大致分两类：一类是把那个不稳定的蛋白"稳住"，让它别散架、别继续沉积；另一类是干脆从源头"关小水龙头"，减少肝脏生产这种蛋白。近三年的国际研究显示，这几类药物能延缓心功能、生活质量或住院情况的恶化；国内也已经有相关药物获批，并进入了医保目录。要不要用、能不能用，由专科医生评估。
+
+但请一定记住三句话：
+
+1. <strong>不是根治</strong>。这些药是"稳住"和"减慢"，不能把已经沉积的物质清掉。
+2. <strong>没有头对头的比较</strong>。几种药之间怎么选、什么顺序，要由有经验的团队根据分型、心功能和肾功能来定。
+3. <strong>越早越好</strong>。越早诊断、心脏还没严重受损时开始，越有机会保住功能。
+
+关键还是"早认出来"：拿着报告到有经验的中心，先分清类型，再谈治疗。别自行网购，也别信"根治"宣传。新药给了希望，但早发现、规范随访，才是把希望用上的前提。
+
+---
+
+<strong>结语</strong>：心肌增厚不是诊断，而是一个线索。它可能是高血压，可能是肥厚型心肌病，也可能是蛋白正在慢慢堆进心脏。当"厚"的原因说不通时，多问一句"为什么厚"，可能就改变了后面的整条路。
+
+> 本文为健康科普，不构成诊断或治疗建议。涉及的药物进展仅作机制层面的介绍，不含具体药名、剂量与用药指导。个体差异大，请遵医嘱就诊，具体诊疗请咨询心内科专科医生。
+
+<strong>参考资料</strong>（数据联网复核，2026-12-08）：
+
+- 田庄, 张抒扬. 重视心脏淀粉样变的诊治[J]. 中华心血管病杂志, 2024, 52(4):327-329.
+- 中华医学会心血管病学分会心力衰竭学组. 转甲状腺素蛋白心脏淀粉样变诊断与治疗中国专家共识[J]. 中华心血管病杂志, 2021, 49(4):324-332.
+- Maurer MS, et al. Tafamidis Treatment for Patients with Transthyretin Amyloid Cardiomyopathy[J]. N Engl J Med, 2018, 379(11):1007-1016.（历史关键证据）
+- Gillmore JD, et al. Efficacy and Safety of Acoramidis in Transthyretin Amyloid Cardiomyopathy[J]. N Engl J Med, 2024, 390(14):132-142.
+- Fontana M, et al. Vutrisiran in Patients with Transthyretin Amyloidosis with Cardiomyopathy[J]. N Engl J Med, 2025, 392(1):33-44.
+- Kittleson MM, et al. Transthyretin Cardiac Amyloidosis Evaluation and Management: 2025 ACC Concise Clinical Guidance[J]. J Am Coll Cardiol, 2026, 87:549-565.`
+  },
+
+  {
     slug: "fish-oil-triglycerides",
     title: "甘油三酯高，普通鱼油能替处方药？",
     date: "2026-10-18",
@@ -2743,6 +2812,141 @@ REDUCE-IT 随机试验支持特定纯 EPA 处方制剂用于相应人群；STREN
 > 关注公众号可第一时间收到更新；本文的公众号版本当前位于草稿箱、待群发，群发后原文链接将在此处更新。您也可在微信中搜索「心血管前沿」关注孟自力医生的公众号，获取更多心血管科普。
 
 关于血脂异常与药物治疗的更多内容，可回到科普主页 [「预防保健」](../index.html#prevent) 与 [「常见问答」](../index.html#faq) 板块查阅。`
+  },
+
+  {
+    slug: "cardio-8-2026-12-07",
+    title: "心血管健康八讲（2026-12-07）｜心肾综合征8讲：心脏累着肾脏、肾脏拖累心脏，这两个器官为什么总绑在一起出问题",
+    date: "2026-12-07",
+    tags: ["每日八讲", "心血管科普", "心肾综合征", "心力衰竭", "慢性肾脏病", "蛋白尿", "利尿剂", "电解质", "短视频口播", "B站日更"],
+    author: "孟自力",
+    summary: "心脏和肾脏在循环、容量、血压和神经激素调节上紧密相连，一个出问题常常连累另一个，这就是心肾综合征。本系列8讲讲清它的双向影响机制、ADQI五型分类、心脏连累肾脏与肾脏连累心脏的具体路径、居家体重尿量腿肿血压的自我观察要点、肌酐eGFR血钾尿白蛋白与利钠肽等化验怎么看、利尿消肿与护肾之间的治疗平衡，以及高血压糖尿病慢性肾病等高危人群和必须立即就医的急症信号——8条60-90秒短视频口播稿，附时间节点、画面字幕建议与权威出处。",
+    body: `<h2 style="font-weight:bold;text-align:center;line-height:1.5;">心血管健康科普·每日八讲（2026年12月7日）</h2>
+<p style="text-align:center;color:#1F4E79;line-height:1.5;">今日小系列：认识心肾综合征8讲（心脏和肾脏，为什么总绑在一起出问题）</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">以下8条为今日哔哩哔哩口播稿，每条60-90秒，结构统一为：开场痛点引入（15秒内）→核心讲解→行动建议→结论提醒。涉及诊疗均提示遵医嘱，不作诊断与疗效承诺；急症请立即拨打120。</p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">1. 第1讲·认识心肾综合征：心脏累着肾脏、肾脏拖累心脏，不是各自孤立出问题</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>主题定位：</b>心肾综合征的基本概念、双向受累本质与公众认知误区</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;"><b>完整口播文案（含时间节点）：</b></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:00-0:15·痛点引入】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">有人心衰住院后查出肌酐升高，也有人肾病史多年后慢慢喘起来。心脏和肾脏看着是两个器官，为什么经常一起出问题？<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:15-0:50·核心讲解】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">心肾综合征，指的是心脏或肾脏其中一个器官发生急性或慢性功能障碍，并诱发另一个器官也出现功能障碍的一组临床综合征。它强调的是<b>双向影响</b>：心功能不好时，肾脏的供血和回流会受影响；肾功能下降时，水液排出、血压调节和毒素清除又会反过来增加心脏负担。两者共享高血压、糖尿病、动脉硬化、炎症、容量负荷等多条共同通路。需要澄清两点：第一，心肾综合征是一组功能关联的诊断思路，不是某一种单独的病；第二，心衰患者合并慢性肾病非常常见，在心衰保留射血分数的大型研究中，约<b>47%～50%</b>的患者 eGFR 低于 60 mL/min/1.73 m²，所以心肾共管并不少见。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:50-1:18·行动建议】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">已经有心脏病或肾病的人，复诊时不要只盯着本专科指标；把血压、尿量、水肿和肾功能变化一起告诉医生，由心内科和肾内科协同评估更稳妥。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【1:18-1:28·结论提醒】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#C00000;">心和肾是一对"联动器官"：一个受伤常拖累另一个；管理上要两头都看，而不是只治一头。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>画面与字幕建议：</b>画面：心脏与肾脏通过血管、血流连线的示意动画，箭头双向；字幕高亮"心肾双向影响""共享高血压/糖尿病/动脉硬化通路""HFpEF研究中47%～50%合并eGFR＜60""协同管理"。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>参考资料清单：</b><br/>· Cardiorenal Syndrome, StatPearls/NCBI Bookshelf，2025：https://ncbi.nlm.nih.gov/books/NBK542305/；<br/>· Cardiorenal Syndrome in Heart Failure with Preserved Ejection Fraction, PMC，2025：https://pmc.ncbi.nlm.nih.gov/articles/PMC11844688/。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><span style="color:#C00000;"><b>合规提示：</b>科普参考，不替代面诊；是否存在心肾共病须由专科医生结合检查判断。</span></p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">2. 第2讲·五型怎么分：心先伤连累肾、肾先伤连累心、全身病同时伤两头</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>主题定位：</b>心肾综合征 ADQI 五型分类的通俗理解与各型常见场景</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;"><b>完整口播文案（含时间节点）：</b></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:00-0:15·痛点引入】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">同样是心肾都不好，有人是心衰后肾变差，有人是肾衰后心脏出问题。分清谁先受伤，方向才不跑偏。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:15-0:50·核心讲解】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">按急性透析质量倡议（ADQI）共识，根据启动器官和急慢性程度，心肾综合征分为五型：<b>1型·急性心肾综合征</b>，急性心衰或心源性休克导致急性肾损伤，是最受关注、也最常见的类型；<b>2型·慢性心肾综合征</b>，慢性心力衰竭长期导致肾功能持续下降；<b>3型·急性肾心综合征</b>，急性肾损伤（如脱水、感染、梗阻）诱发急性心衰或心脏损伤；<b>4型·慢性肾心综合征</b>，慢性肾病长期引起左室肥厚、舒张功能下降甚至心肌病和慢性心衰；<b>5型·继发性心肾综合征</b>，由糖尿病、高血压、脓毒症、淀粉样变等全身系统性疾病同时损伤心脏和肾脏。分型的意义在于：治疗首先要追回到底是谁先出问题、是急性还是慢性，再决定优先纠正容量、供血还是控制基础病。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:50-1:18·行动建议】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">就诊时按时间线说清：是先胸闷气短水肿，还是先尿量减少、肌酐升高；保留既往化验单，帮助医生判断属于哪一型。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【1:18-1:28·结论提醒】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#C00000;">五型看两件事：谁先伤、急还是慢；分清主次和急慢性，治疗才不会只在一头使劲。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>画面与字幕建议：</b>画面：五型对照表，心→肾两型、肾→心两型、全身型一行，配急/慢标签；字幕高亮"1型急性心→肾 2型慢性心→肾 3型急性肾→心 4型慢性肾→心 5型全身病同伤""先分主次急慢"。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>参考资料清单：</b><br/>· Cardiorenal Syndrome, StatPearls/NCBI Bookshelf（ADQI五型），2025：https://ncbi.nlm.nih.gov/books/NBK542305/；<br/>· From cardiorenal to cardiovascular–kidney–metabolic syndromes, European Heart Journal，2024：https://academic.oup.com/eurheartj/article/46/8/682/7928657；<br/>· 心肾综合征的防治，中华医学会肾脏病学分会：https://csnchina.cma.org.cn/cn/news.asp?id=172.html。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><span style="color:#C00000;"><b>合规提示：</b>科普参考，分型与病因判断须由心血管与肾内科专科完成。</span></p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">3. 第3讲·心脏不好怎样连累肾脏：淤血、低灌注、神经激素和炎症在起作用</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>主题定位：</b>心功能下降影响肾功能的主要病理生理通路（通俗版）</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;"><b>完整口播文案（含时间节点）：</b></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:00-0:15·痛点引入】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">心衰一加重，腿肿、喘不上气，复查发现肌酐也往上走。心脏的事，怎么会把肾也拖下水？<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:15-0:50·核心讲解】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">心脏功能下降后，肾脏主要受到几条通路影响：一是<b>静脉淤血</b>，心脏排血不畅，血液回流受阻，肾静脉压力升高，肾脏淤血、间质水肿，过滤效率下降；二是<b>肾脏灌注不足</b>，心输出量降低，到达肾脏的有效血流减少，肾小球供血不足；三是<b>神经激素系统被激活</b>，交感神经和肾素-血管紧张素-醛固酮系统兴奋，血管收缩、水钠潴留，进一步加重肾脏负担；四是长期<b>炎症与氧化应激</b>，慢性心衰状态下的炎症因子和内皮功能异常，也会损伤肾小血管。这些机制叠加，就可能出现尿量减少、水肿加重和血肌酐上升。反过来讲，把淤血和容量控制好、改善心输出量，也是在保护肾脏。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:50-1:18·行动建议】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">心衰患者按医嘱记录每日体重和水肿变化，配合复查肾功能与电解质；不要因为担心伤肾就自行停掉利尿剂或心衰药物。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【1:18-1:28·结论提醒】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#C00000;">心衰连累肾，靠的是淤血、供血不足、神经激素激活和炎症；稳住心脏容量和供血，就是在同时护肾。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>画面与字幕建议：</b>画面：四条通路图标（淤血、低灌注、RAAS/交感激活、炎症）从心脏指向肾脏；字幕高亮"肾静脉淤血""有效灌注不足""水钠潴留""炎症与内皮损伤""控容量=护肾"。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>参考资料清单：</b><br/>· Standardized Definitions of Changes in Kidney Function in Trials of Heart Failure, JACC/HF-ARC Expert Panel，2025：https://www.jacc.org/doi/10.1016/j.jacc.2024.11.041；<br/>· Cardiorenal Syndrome, StatPearls/NCBI Bookshelf，2025：https://ncbi.nlm.nih.gov/books/NBK542305/。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><span style="color:#C00000;"><b>合规提示：</b>科普参考，机制解释不等同于个体诊断；用药调整须遵医嘱。</span></p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">4. 第4讲·肾脏不好怎样连累心脏：水钠潴留、高血压、贫血和血管钙化</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>主题定位：</b>慢性肾病增加心脏负担的主要途径与共病风险</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;"><b>完整口播文案（含时间节点）：</b></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:00-0:15·痛点引入】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">有人一直在随访肾病，后来慢慢出现血压高、走路喘、心跳变弱。肾的问题，又是怎么变成心脏负担的？<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:15-0:50·核心讲解】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">慢性肾病对心脏的影响是多方面的：第一，<b>水钠排出减少</b>，体内液体潴留，血容量增加，心脏前负荷变大，容易出现水肿和心衰；第二，<b>血压长期升高</b>，肾脏参与血压和容量调节，肾性高血压会加重左心室肥厚和动脉硬化；第三，<b>贫血</b>，肾脏分泌促红细胞生成素减少，贫血让心脏每次搏动都要更费力，长期可诱发心肌损伤；第四，<b>钙磷代谢紊乱和血管钙化</b>，矿物质代谢异常使血管变硬、弹性下降，冠脉和外周血管受累；此外，蛋白尿、慢性炎症和高尿酸等也共同推高心血管风险。我国成人慢性肾脏病患病率约<b>8.2%</b>，患者基数较大，而 CKD 人群高血压控制率并不理想，因此肾病随访中必须同时关注血压、心功能和贫血。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:50-1:18·行动建议】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">慢性肾病患者定期监测血压、尿白蛋白、血红蛋白和电解质；出现活动后气短、夜间憋气、下肢水肿时及时评估心功能，不要只在肾内科随访。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【1:18-1:28·结论提醒】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#C00000;">肾病连累心脏，主要靠水多、压高、贫血和血管变硬；护肾的同时把血压、容量和贫血管住，心脏才少受累。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>画面与字幕建议：</b>画面：肾脏→心脏四条通路（容量、血压、贫血、钙化）图标串联；字幕高亮"水钠潴留""肾性高血压""促红素减少致贫血""钙磷紊乱与血管钙化""成人CKD患病率约8.2%"。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>参考资料清单：</b><br/>· 成人慢性肾脏病食养指南（2024年版），国家卫生健康委员会（成人CKD患病率约8.2%、约8200万）：https://www.nhc.gov.cn/cms-search/downFiles/44dfbbd0f46e48cca7d9d20d883d2add.pdf；<br/>· 延缓慢性肾脏病进展临床管理指南（2025年版），中华肾脏病杂志：http://www.cjn.org.cn/EN/10.3760/cma.j.cn441217-20250121-00143；<br/>· Advanced CKD coexisting with heart failure: management, PMC，2025：https://pmc.ncbi.nlm.nih.gov/articles/PMC12089769/。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><span style="color:#C00000;"><b>合规提示：</b>科普参考，贫血、降压与矿物质治疗须由专科医生评估后进行。</span></p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">5. 第5讲·居家观察：体重、尿量、腿肿、血压，哪些变化要主动找医生</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>主题定位：</b>心肾共病患者可操作的居家自我监测指标与预警阈值</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;"><b>完整口播文案（含时间节点）：</b></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:00-0:15·痛点引入】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">心脏和肾脏的变化，身体最早给出的信号往往是体重、尿量和腿肿。在家记哪几项、怎么算异常？<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:15-0:50·核心讲解】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">居家最实用的是四件事：<b>称体重</b>，每天固定时间、同样衣着、排便后称重；心衰指南建议利尿消肿期间每日体重减轻约<b>0.5～1.0 kg</b>为宜，若短期内体重快速上涨，往往提示体内水钠潴留；<b>看尿量</b>，留意全天尿量是否明显减少、夜尿增多或尿色异常；<b>查水肿</b>，按压小腿前侧或踝关节，看是否凹陷、两侧是否对称，同时留意裤腰、鞋口变紧；<b>测血压</b>，固定手臂和体位，记录早晚血压。此外还要留意活动耐量变化：同样的路比以前更容易喘、夜间需要垫高枕头才能睡、腹胀食欲变差，都可能是容量或心功能变化的线索。出现明显少尿或无尿、水肿快速加重、不能平卧时，应尽快就医评估，而不是自行加利尿剂。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:50-1:18·行动建议】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">用一本小本子或手机表格连续记录体重、血压、尿量和水肿情况，复诊时带给医生；按医嘱限盐、限水，不要凭感觉自行增减药量。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【1:18-1:28·结论提醒】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#C00000;">体重、尿量、水肿、血压是心肾共病最早期的"晴雨表"；连续记录、交给医生判断，比自己在家调药更安全。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>画面与字幕建议：</b>画面：体重秤、量杯/尿量、小腿按压凹陷、血压计四格图标；字幕高亮"每日固定时间称重""消肿期日减0.5～1.0 kg""尿量明显减少要警惕""踝部凹陷性水肿""活动耐量下降、夜间憋气"。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>参考资料清单：</b><br/>· 中国心力衰竭诊断和治疗指南2024（上），中华医学会心血管病学分会（体重监测、利尿剂与复查节奏）：https://csc.cma.org.cn/art/2024/4/18/art_619_56220.html；<br/>· 心力衰竭容量管理中国专家建议（尿量、体重与容量判断）：http://www.shturl.cc/10aebbea1e30c6cec6d8c2f04b719cb6。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><span style="color:#C00000;"><b>合规提示：</b>科普参考，记录仅供复诊参考；用药与补液方案须遵医嘱，急症立即拨打120。</span></p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">6. 第6讲·化验单看什么：肌酐、eGFR、血钾、尿白蛋白和利钠肽，肌酐为什么会"滞后"</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>主题定位：</b>心肾共病常用化验指标的通俗含义与解读注意事项</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;"><b>完整口播文案（含时间节点）：</b></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:00-0:15·痛点引入】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">复诊一摞化验单：肌酐、eGFR、血钾、尿白蛋白、BNP，到底先看哪几个？为什么医生说肌酐升高往往已经"晚了一步"？<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:15-0:50·核心讲解】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">常用指标各有分工：<b>血肌酐和 eGFR</b>反映肾小球滤过功能，eGFR 是估算的肾功能水平，比单看肌酐更直观；但肌酐是"滞后"指标，早期肾损伤时它可能仍在正常范围，等到明显升高，肾功能往往已经丢失较多。<b>尿白蛋白/肌酐比（UACR）</b>反映早期肾损伤和蛋白尿，是糖尿病、高血压人群很重要的筛查指标，UACR≥30 mg/g 即提示白蛋白尿。<b>血钾</b>在心衰用药中尤其关键，利尿剂可能丢钾，而部分心衰药物和肾功能下降又可能引起高钾，血钾异常可诱发心律失常。<b>BNP 或 NT-proBNP</b>主要反映心脏负荷和心功能，受年龄、肾功能等影响，要结合症状动态看，不能凭一个数值下结论。化验单要结合趋势、症状和基础病综合解读，单次数值不必过度恐慌，但连续变化必须重视。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:50-1:18·行动建议】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">保留历次化验单对比变化趋势；按医生安排在起始或调整利尿剂、心衰药物后1～2周复查血钾和肾功能；不要只看箭头高低自行判断病情。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【1:18-1:28·结论提醒】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#C00000;">肌酐/eGFR看滤过、尿白蛋白找早伤、血钾防心律失常、利钠肽看心负荷；指标要看趋势、综合判断，单张化验单不下结论。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>画面与字幕建议：</b>画面：化验单逐项标注（肌酐/eGFR、UACR、血钾、BNP），配"滞后""趋势"标签；字幕高亮"肌酐早期可正常""UACR≥30 mg/g为白蛋白尿""血钾异常可致心律失常""利钠肽看动态趋势"。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>参考资料清单：</b><br/>· 中国慢性肾脏病筛查、诊断及治疗临床实践指南（2026版），中华肾脏病杂志（肾损伤标志与UACR）：http://www.cjn.org.cn/CN/10.3760/cma.j.cn441217-20251005-01003；<br/>· 中国心力衰竭诊断和治疗指南2024（下），中华医学会心血管病学分会（电解质、肾功能监测）：https://csc.cma.org.cn/art/2024/4/18/art_619_56221.html；<br/>· Standardized Definitions of Changes in Kidney Function in Heart Failure, JACC/HF-ARC，2025：https://www.jacc.org/doi/10.1016/j.jacc.2024.11.041。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><span style="color:#C00000;"><b>合规提示：</b>科普参考，化验单解读与用药调整须由专科医生完成。</span></p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">7. 第7讲·治疗的平衡：消肿护肾两头难，利尿剂、心衰药滴定和高钾，别自己调</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>主题定位：</b>心肾共病治疗中的容量、肾功能与电解质平衡原则及用药边界</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;"><b>完整口播文案（含时间节点）：</b></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:00-0:15·痛点引入】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">消肿怕伤肾，护肾又怕心衰加重；吃药后肌酐轻度升高、血钾偏高，要不要停药？这正是心肾共病最讲究平衡的地方。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:15-0:50·核心讲解】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">治疗的核心是在<b>减轻淤血和保护肾功能之间找平衡</b>。有液体潴留的心衰患者需要利尿剂减轻水肿，常用袢利尿剂；利尿效果不好时，医生可能增加剂量、更换袢利尿剂、静脉推注联合持续泵入，或联合不同种类利尿剂，但这都需要在监测尿量、血压、肾功能和电解质下进行。心衰的规范治疗药物（如β受体阻滞剂、RAAS抑制剂/ARNI、醛固酮受体拮抗剂、SGLT2抑制剂等）在心肾共病中常常既护心也有肾脏获益，但在肾功能下降或高钾血症时需要谨慎滴定。需要澄清一个常见误解：开始使用影响肾功能的药物后，eGFR出现<b>短期、一过性</b>轻度下降，并不一定代表长期预后变差，也不必然意味着要立即减药；同理，SGLT2抑制剂用药初期 eGFR 可能轻度下降，但长期有肾脏保护作用。是否减量、停药，要结合血压、容量、血钾和肾功能趋势综合判断，不能自己看一次化验单就改药。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:50-1:18·行动建议】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">按医嘱规律复诊、复查肾功能和血钾；出现明显乏力、心慌、肌肉无力、尿量骤减或水肿加重，及时联系医生；切勿自行停药、加量或用偏方"护肾"。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【1:18-1:28·结论提醒】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#C00000;">心肾共病用药是"滴定+监测"的平衡艺术：一过性指标变化不等于要停药；任何调药都交给专科医生，不自己动手。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>画面与字幕建议：</b>画面：天平两端"减轻淤血/保护肾功能"，中间血钾、eGFR监测面板；字幕高亮"袢利尿剂为基础""多药联合需监测""eGFR一过性下降不必然减药""SGLT2i初期轻度下降、长期护肾""调药须遵医嘱"。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>参考资料清单：</b><br/>· 中国心力衰竭诊断和治疗指南2024（上、下），中华医学会心血管病学分会（利尿剂反应、电解质与肾功能监测）：https://csc.cma.org.cn/art/2024/4/18/art_619_56220.html ；https://csc.cma.org.cn/art/2024/4/18/art_619_56221.html；<br/>· CDQI国家标准化心力衰竭中心标准化诊疗路径（GDMT下肾功能异常及高钾血症处理、一过性eGFR变化），2024：https://www.cdqi.org.cn/%E9%80%9A%E7%9F%A5%E5%85%AC%E5%91%8A/479.html；<br/>· Advanced CKD coexisting with heart failure: management, PMC，2025：https://pmc.ncbi.nlm.nih.gov/articles/PMC12089769/。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><span style="color:#C00000;"><b>合规提示：</b>科普参考，不构成处方或调药建议；具体药物、剂量与联合方案须由心内科、肾内科医生个体化决定。</span></p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">8. 第8讲·高危人群与急症：高血压、糖尿病、肾病、蛋白尿、心梗心衰史，哪些信号必须马上就医</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>主题定位：</b>心肾共病高危背景、日常防控要点与必须立即就医的红旗信号</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;"><b>完整口播文案（含时间节点）：</b></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:00-0:15·痛点引入】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">哪些人最需要同时护心护肾？出现哪些表现，不能在家观察、必须马上去医院？这一讲收尾讲清楚。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:15-0:50·核心讲解】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">心肾共病的高危背景包括：长期<b>高血压</b>、<b>糖尿病</b>、已有<b>慢性肾脏病</b>、尿白蛋白升高、既往<b>心肌梗死或心力衰竭</b>、肥胖、高尿酸血症、长期吸烟，以及有心血管或肾病家族史者。日常防控的主线并不复杂：规范控制血压和血糖，多数非透析 CKD 患者血压目标可参照 <b>＜130/80 mmHg</b>（具体目标由医生个体化定）；低盐饮食、控制体重、规律作息、按医嘱用药和复查，避免自行使用可能伤肾的止痛药、来路不明的偏方和保健品。需要立即就医或拨打120的红旗信号包括：尿量明显减少甚至无尿；严重呼吸困难、不能平卧、咳粉红色泡沫痰；胸痛持续不缓解；下肢或全身水肿短期内快速加重伴腹胀；明显心慌、晕厥或意识异常；血压显著升高伴剧烈头痛、视物模糊等。这些提示可能出现急性心衰、急性肾损伤或严重心律失常，不能拖延。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【0:50-1:18·行动建议】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">高危人群定期筛查血压、血糖、肾功能和尿白蛋白；把心肾指标一起纳入年度体检；牢记急症信号，出现红旗表现先就医，再联系长期随访医生。<br/></p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#0070C0;">【1:18-1:28·结论提醒】</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;font-weight:bold;color:#C00000;">控压控糖、定期筛查、不乱用止痛药偏方，是护心护肾的基础；少尿、严重喘憋、胸痛、晕厥和快速水肿，立即拨打120。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>画面与字幕建议：</b>画面：高危人群图标墙 + 急症红旗清单；字幕高亮"高血压/糖尿病/CKD/蛋白尿/心梗心衰史""血压目标＜130/80 mmHg（个体化）""避免伤肾止痛药与偏方""少尿无尿、不能平卧、胸痛、晕厥、快速水肿立即120"。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><b>参考资料清单：</b><br/>· 延缓慢性肾脏病进展临床管理指南（2025年版），中华肾脏病杂志（血压目标与合并心衰用药）：http://www.cjn.org.cn/EN/10.3760/cma.j.cn441217-20250121-00143；<br/>· 国家基层高血压防治管理指南2025版（高血压合并慢性肾脏病管理）：https://hbp-office.nccd.org.cn/files/%E5%9B%BD%E5%AE%B6%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%972025%E7%89%88.pdf；<br/>· 成人慢性肾脏病食养指南（2024年版），国家卫生健康委员会：https://www.nhc.gov.cn/cms-search/downFiles/44dfbbd0f46e48cca7d9d20d883d2add.pdf；<br/>· 中国心力衰竭诊断和治疗指南2024，中华医学会心血管病学分会：https://csc.cma.org.cn/art/2024/4/18/art_619_56220.html。</p>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;"><span style="color:#C00000;"><b>合规提示：</b>科普参考，血压血糖目标、用药与筛查频率须由专科医生个体化制定；急症立即拨打120。</span></p>
+
+<h3 style="font-weight:bold;color:#1F4E79;line-height:1.5;">发布前合规总提示</h3>
+<p style="line-height:1.5;letter-spacing:1px;text-indent:2em;">本系列8条内容为面向大众的健康科普参考，不构成诊断、治疗方案或处方承诺；个体病情存在差异，具体检查、用药、手术与随访安排请咨询心内科、肾内科等专业医生并遵医嘱。文中数据与结论均标注出处，优先采用近3年国内外指南、专家共识与核心期刊资料。若出现持续胸痛、严重呼吸困难、少尿无尿、晕厥、快速水肿或意识异常等急症表现，请立即拨打120。全部稿件未写入任何密码、cookie 或 token。</p>`
   },
 
   {
