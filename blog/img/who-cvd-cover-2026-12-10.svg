@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1175" height="500" viewBox="0 0 1175 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8c2620"/>
+      <stop offset="0.55" stop-color="#a83029"/>
+      <stop offset="1" stop-color="#c04338"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+  <rect width="1175" height="500" fill="url(#bg)"/>
+  <rect width="1175" height="500" fill="url(#glow)"/>
+
+  <!-- 装饰圆环 -->
+  <circle cx="925" cy="250" r="200" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="925" cy="250" r="160" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="925" cy="250" r="120" fill="#ffffff" fill-opacity="0.05"/>
+
+  <!-- 占位式心脏教学示意图（抽象轮廓，非写实解剖） -->
+  <g transform="translate(925,250) scale(1.15)" fill="none" stroke="#ffffff" stroke-opacity="0.92" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0,52 C-46,18 -64,-14 -58,-44 C-53,-70 -30,-82 -10,-70 C-4,-66 0,-60 0,-60 C0,-60 4,-66 10,-70 C30,-82 53,-70 58,-44 C64,-14 46,18 0,52 Z"/>
+    <path d="M-14,-66 C-16,-92 -6,-104 6,-108" stroke-opacity="0.7"/>
+    <path d="M18,-64 C22,-88 34,-94 44,-96" stroke-opacity="0.7"/>
+    <path d="M-30,-58 C-46,-72 -52,-84 -50,-96" stroke-opacity="0.5"/>
+  </g>
+  <!-- 心电示意线 -->
+  <path d="M795,372 h36 l12,-22 l14,44 l14,-66 l14,44 h36" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 左侧文字区 -->
+  <text x="62" y="86" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="22" letter-spacing="3" fill="#ffffff" fill-opacity="0.82">心血管前沿 · 循证科普</text>
+  <rect x="62" y="104" width="56" height="4" rx="2" fill="#ffffff" fill-opacity="0.9"/>
+
+  <text x="62" y="192" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="70" font-weight="700" fill="#ffffff">全球头号死因</text>
+  <text x="64" y="245" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="31" fill="#ffffff" fill-opacity="0.9">读懂 WHO 心血管病事实清单</text>
+
+  <!-- 数据卡片 -->
+  <g font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+    <rect x="62" y="292" width="205" height="104" rx="12" fill="url(#card)"/>
+    <text x="80" y="348" font-size="46" font-weight="700" fill="#ffffff">1980万</text>
+    <text x="82" y="380" font-size="19" fill="#ffffff" fill-opacity="0.85">2022 年死亡人数</text>
+
+    <rect x="281" y="292" width="168" height="104" rx="12" fill="url(#card)"/>
+    <text x="299" y="348" font-size="46" font-weight="700" fill="#ffffff">32%</text>
+    <text x="301" y="380" font-size="19" fill="#ffffff" fill-opacity="0.85">占全球死亡</text>
+
+    <rect x="463" y="292" width="168" height="104" rx="12" fill="url(#card)"/>
+    <text x="481" y="348" font-size="46" font-weight="700" fill="#ffffff">85%</text>
+    <text x="483" y="380" font-size="19" fill="#ffffff" fill-opacity="0.85">心梗与卒中</text>
+  </g>
+
+  <text x="64" y="452" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="19" fill="#ffffff" fill-opacity="0.8">孟自力 主任医师 · 河北医科大学第一医院 · 数据据 WHO 2025 事实清单</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1175" height="500" viewBox="0 0 1175 500">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a2c4a"/>
+      <stop offset="0.55" stop-color="#9c3557"/>
+      <stop offset="1" stop-color="#b84a68"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0.78" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+  <rect width="1175" height="500" fill="url(#bg2)"/>
+  <rect width="1175" height="500" fill="url(#glow2)"/>
+
+  <!-- 装饰圆环 -->
+  <circle cx="925" cy="250" r="200" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="925" cy="250" r="160" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="925" cy="250" r="120" fill="#ffffff" fill-opacity="0.05"/>
+
+  <!-- 占位式教学示意图：右心 → 肺循环 管道示意（抽象，非写实解剖） -->
+  <g stroke="#ffffff" stroke-opacity="0.9" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 右心框 -->
+    <rect x="862" y="196" width="120" height="108" rx="16" stroke-opacity="0.85"/>
+    <text x="922" y="258" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="30" fill="#ffffff" stroke="none" text-anchor="middle">右心</text>
+    <!-- 肺动脉向上到肺 -->
+    <path d="M922,196 C922,150 880,140 880,112"/>
+    <path d="M922,196 C922,150 964,140 964,112"/>
+    <!-- 肺泡示意 -->
+    <circle cx="862" cy="94" r="20" stroke-opacity="0.7"/>
+    <circle cx="898" cy="82" r="20" stroke-opacity="0.7"/>
+    <circle cx="946" cy="82" r="20" stroke-opacity="0.7"/>
+    <circle cx="982" cy="94" r="20" stroke-opacity="0.7"/>
+    <!-- 回流到左心示意 -->
+    <path d="M880,112 C840,130 828,170 828,210" stroke-opacity="0.5" stroke-dasharray="8 8"/>
+    <!-- 压力升高箭头 -->
+    <path d="M1000,196 l0,-70 m-14,16 l14,-16 l14,16" stroke-opacity="0.8"/>
+    <text x="1002" y="112" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="20" fill="#ffffff" stroke="none">压力↑</text>
+  </g>
+
+  <!-- 左侧文字区 -->
+  <text x="62" y="86" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="22" letter-spacing="3" fill="#ffffff" fill-opacity="0.82">心血管前沿 · 循证科普</text>
+  <rect x="62" y="104" width="56" height="4" rx="2" fill="#ffffff" fill-opacity="0.9"/>
+
+  <text x="62" y="185" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="60" font-weight="700" fill="#ffffff">走两步就喘</text>
+  <text x="62" y="252" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="60" font-weight="700" fill="#ffffff">别只当是老了</text>
+  <text x="64" y="300" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="28" fill="#ffffff" fill-opacity="0.9">肺动脉高压，先认清三个问题</text>
+
+  <!-- 要点标签 -->
+  <g font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+    <rect x="62" y="336" width="158" height="56" rx="28" fill="url(#card2)"/>
+    <text x="141" y="372" font-size="22" fill="#ffffff" text-anchor="middle">何时想到它</text>
+
+    <rect x="234" y="336" width="158" height="56" rx="28" fill="url(#card2)"/>
+    <text x="313" y="372" font-size="22" fill="#ffffff" text-anchor="middle">彩超与导管</text>
+
+    <rect x="406" y="336" width="158" height="56" rx="28" fill="url(#card2)"/>
+    <text x="485" y="372" font-size="22" fill="#ffffff" text-anchor="middle">治疗新进展</text>
+  </g>
+
+  <text x="64" y="452" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="19" fill="#ffffff" fill-opacity="0.8">孟自力 主任医师 · 河北医科大学第一医院 · 科普参考，请遵医嘱就诊</text>
+</svg>
