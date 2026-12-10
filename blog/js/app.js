@@ -122,6 +122,40 @@
     return '<div class="empty"><div class="em-ico">◎</div><p>' + esc(msg) + "</p></div>";
   }
 
+  /* ---------- 本期聚焦：两篇并排专题 ---------- */
+  var FOCUS = [
+    { slug: "who-cvd-factsheet-2026-12-10",
+      cover: "img/who-cvd-cover-2026-12-10.webp",
+      label: "世界卫生组织 · 2025 事实清单" },
+    { slug: "pulmonary-hypertension-three-questions-2026-12-09",
+      cover: "img/pulmonary-hypertension-cover-2026-12-09.webp",
+      label: "心内科视角 · 三个关键问题" }
+  ];
+  function focusBlock() {
+    var cards = FOCUS.map(function (f) {
+      var p = findPost(f.slug);
+      if (!p) return "";
+      return '' +
+        '<a class="focus-card" href="#/post/' + encodeURIComponent(p.slug) + '">' +
+        '  <div class="focus-img"><img src="' + f.cover + '" alt="' + esc(p.title) + '" loading="lazy"></div>' +
+        '  <div class="focus-body">' +
+        '    <span class="focus-label">' + esc(f.label) + "</span>" +
+        "    <h3>" + esc(p.title) + "</h3>" +
+        '    <p class="focus-sum">' + esc(cutSummary(p.summary, 96)) + "</p>" +
+        '    <span class="focus-more">阅读全文 →</span>' +
+        "  </div>" +
+        "</a>";
+    }).filter(Boolean).join("");
+    if (!cards) return "";
+    return '' +
+      '<section class="focus">' +
+      '  <div class="focus-head"><span class="focus-eyebrow">本期聚焦</span>' +
+      "    <h2>心血管病，从全球数据到日常症状</h2>" +
+      "    <p>两篇新作并排呈现：一篇读懂 WHO 最新事实清单，一篇讲清肺动脉高压的三个关键问题。</p></div>" +
+      '  <div class="focus-grid">' + cards + "</div>" +
+      "</section>";
+  }
+
   /* ---------- 视图：文章列表 ---------- */
   function viewList(page) {
     var all = sortedPosts();
@@ -138,6 +172,7 @@
         '<a href="#/about">关于我</a>' +
         '<a href="../index.html">回到科普主页</a>' +
         "</div></div>";
+      h += focusBlock();
     }
     h += '<div class="page-head"><span class="eyebrow">全部文章 · 按发布时间倒序</span>' +
       '<h2 class="page-title">最新文章</h2>' +
