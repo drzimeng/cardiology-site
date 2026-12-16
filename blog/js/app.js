@@ -17,6 +17,9 @@
 
   var POSTS = (window.POSTS || []).map(function (p, i) { p._i = i; return p; });
   var PAGE_SIZE = 10;
+  /* 低权重生活类栏目：与本站心血管主旨无关，排序沉底、不进相关推荐、不进首页聚焦 */
+  var LOW_PRIORITY_TAG = "其他-日常生活";
+  function isLowPriority(p) { return (p.tags || []).indexOf(LOW_PRIORITY_TAG) >= 0; }
 
   /* ---------- Markdown 配置 ---------- */
   if (window.marked) {
@@ -40,6 +43,9 @@
     return s.length > n ? s.slice(0, n) + "…" : s;
   }
   function byDateIndex(a, b) {
+    /* 低权重生活类文章一律排在普通科普文章之后 */
+    var la = isLowPriority(a) ? 1 : 0, lb = isLowPriority(b) ? 1 : 0;
+    if (la !== lb) return la - lb;
     return String(b.date).localeCompare(String(a.date)) || a._i - b._i;
   }
   function sortedPosts() { return POSTS.slice().sort(byDateIndex); }
@@ -68,7 +74,8 @@
 
   /* 相关文章：按标签重合度取 3–5 篇 */
   function relatedPosts(post) {
-    var others = POSTS.filter(function (p) { return p.slug !== post.slug; });
+    /* 生活类文章不作为心血管文章的相关推荐出现 */
+    var others = POSTS.filter(function (p) { return p.slug !== post.slug && !isLowPriority(p); });
     var scored = others.map(function (p) {
       var s = (p.tags || []).filter(function (t) { return (post.tags || []).indexOf(t) >= 0; }).length;
       return { p: p, s: s };
