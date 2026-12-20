@@ -17,9 +17,11 @@
 
   var POSTS = (window.POSTS || []).map(function (p, i) { p._i = i; return p; });
   var PAGE_SIZE = 10;
-  /* 低权重生活类栏目：与本站心血管主旨无关，排序沉底、不进相关推荐、不进首页聚焦 */
-  var LOW_PRIORITY_TAG = "其他-日常生活";
-  function isLowPriority(p) { return (p.tags || []).indexOf(LOW_PRIORITY_TAG) >= 0; }
+  /* 低权重栏目：凡带有以「其他-」开头的标签（如「其他-日常生活」「其他-医学史话」），
+     均视为与本站心血管主旨无关的延伸内容——排序沉底、不进相关推荐、不进首页聚焦。 */
+  function isLowPriority(p) {
+    return (p.tags || []).some(function (t) { return String(t).indexOf("其他-") === 0; });
+  }
 
   /* ---------- Markdown 配置 ---------- */
   if (window.marked) {
